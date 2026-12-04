@@ -1,0 +1,283 @@
+/* ================================== COLOR VARIABLES ================================== */
+
+:root {--primary: #2e8f87; --dark: #216b66; --light: #65b8b0; --pale: #d9efed; --background: #f5f9f9; --text: #282f33; --white: #ffffff;}
+
+body.dark-mode {--primary: #4fb6ad; --dark: #0f1a1c; --light: #78cfc7; --pale: #d4eeee; --background: #121212; --text: #f5f5f5; --white: #1e1e1e;}
+
+.theme-toggle {background-color: var(--dark); color: white; border: none; border-radius: 6px; padding: 10px 14px; cursor: pointer; font-weight: bold;}
+
+.theme-toggle:hover {background-color: var(--light);}
+
+/* ================================== GENERAL PAGE STYLING ================================== */
+
+* {box-sizing: border-box;}
+
+html {scroll-behavior: smooth; scroll-padding-top: 20px;}
+
+body {margin: 0; font-family: Arial, sans-serif; background-color: var(--background); color: var(--text); line-height: 1.6;}
+
+.eyebrow {display: block; color: var(--primary); font-size: 0.85rem; font-weight: bold; text-transform: uppercase; letter-spacing: 2px; margin: 0 0 8px;}
+
+#about {text-align: center;}
+
+#about p {max-width: 750px; margin-left: auto; margin-right: auto; text-align: left;}
+
+/* ================================== ACCESSIBILITY ================================== */
+
+.skip-link {position: absolute; top: -100px; left: 10px; background: white; color: var(--dark); padding: 10px; z-index: 100;}
+
+.skip-link:focus {top: 10px;}
+
+a:focus-visible {outline: 3px solid #ffcc00; outline-offset: 4px;}
+
+/* ================================== HEADER ================================== */
+
+.site-header {text-align: center; padding: 18px 12px; background-color: var(--dark); color: white;}
+
+.site-header h1 {margin: 0; font-size: clamp(22px, 5vw, 32px);}
+
+.site-header p {margin: 4px 0 0; color: var(--pale);}
+
+/* ================================== MAIN PAGE LAYOUT ================================== */
+
+.page-layout {display: block; min-height: 100vh; margin-left: 0;}
+
+main {width: 100%; min-width: 0; padding: 20px 14px;}
+
+/* ================================== HERO SECTION ================================== */
+
+.hero {display: flex; flex-direction: row; align-items: center; gap: 12px; padding: 25px 10px; background-color: var(--white); border-radius: 12px; box-shadow: 0 3px 15px rgba(0,0,0,0.06);}
+
+.profile-image {width: 34%; max-width: 150px; height: auto; object-fit: cover; border-radius: 12px; flex-shrink: 0;}
+
+.hero-content {flex: 1; min-width: 0;}
+
+.hero-content h2 {font-size: clamp(17px, 4vw, 32px); line-height: 1.2; margin: 5px 0 10px;}
+
+.hero-content h3 {font-size: clamp(13px, 2.5vw, 19px); color: var(--primary); margin: 8px 0;}
+
+.hero-content p {font-size: 13px;}
+
+/* ================================== BUTTONS ================================== */
+
+.primary-button {display: inline-block; background-color: var(--primary); color: white; text-decoration: none; font-weight: bold; padding: 10px 16px; border-radius: 7px; margin-top: 10px; font-size: 13px;}
+
+.primary-button:hover {background-color: var(--dark);}
+
+/* ================================== GENERAL CONTENT SECTIONS ================================== */
+
+.content-section {padding: 35px 10px; border-bottom: 1px solid var(--pale); scroll-margin-top: 20px;}
+
+.content-section h2, .site-footer h2 {font-size: 26px; color: var(--text); margin: 5px 0 15px;}
+
+.content-section > p:not(.eyebrow) {max-width: 750px;}
+
+/* ================================== SKILLS SECTION ================================== */
+
+.skills-grid {display: flex; flex-direction: column;align-items: flex-start; gap: 15px; margin-top: 20px;}
+
+.skill-card {display: inline-block; width: fit-content; max-width: 100%; background-color:var(--white); border-left: 4px solid var(--primary); border-radius: 8px; padding: 18px; padding-bottom: 0; box-shadow: 0 2px 10px rgba(0,0,0,0.05);}
+
+.skill-card h3 {color: var(--text); margin-top: 0;}
+
+/* GRAPHIC DESIGN TABLE */
+
+table {width: 100%; border-collapse: collapse; background-color: var(--white); margin-top: 15px; border-radius: 8px; margin-bottom: 15px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,0.05);}
+
+th, td {padding: 15px; text-align: left; border-bottom: 1px solid var(--pale);}
+
+th {background-color: var(--dark); color: white;}
+
+td {color: var(--text);}
+
+tr:nth-child(even) {background-color: var(--background);}
+
+/* ================================== PROJECTS GALLERY ================================== */
+
+.projects-grid {display: grid; grid-template-columns: 1fr; gap: 18px; margin-top: 20px;}
+
+.project-card {background-color: var(--white); border-radius: 10px; overflow: hidden; box-shadow: 0 3px 12px rgba(0,0,0,0.07); transition: transform 0.3s ease, box-shadow 0.3s ease;}
+
+.project-card:hover {transform: translateY(-5px); box-shadow: 0 6px 18px rgba(0,0,0,0.12);}
+
+/* RESPONSIVE PROJECT IMAGES */
+
+.project-image {width: 100%; height: 180px; overflow: hidden; background-color: var(--pale); display: flex; justify-content: center; align-items: center;}
+
+.project-image img {width: 100%; height: 100%; object-fit: contain; display: block;}
+
+/* PROJECT INFORMATION */
+
+.project-info {padding: 18px;}
+
+.project-info h3 {color: var(--text); margin: 5px 0;}
+
+.project-info p {font-size: 14px;}
+
+.project-category {color: var(--primary); font-size: 11px !important; font-weight: bold; text-transform: uppercase; letter-spacing: 1px;}
+
+.filter-button {border: 1px solid var(--primary); background-color: white; color: var(--dark); padding: 9px 14px; border-radius: 20px; cursor: pointer; font-weight: bold; font-size: 12px;}
+
+.filter-button:hover, .filter-button.active {background-color: var(--primary); color: white;}
+
+.filter-button:focus-visible {outline: 3px solid #ffcc00; outline-offset: 3px;}
+
+/* TABLETS AND DESKTOPS */
+
+@media screen and (min-width: 768px) {.projects-grid {grid-template-columns: repeat(2, 1fr);}}
+
+/* LARGE DESKTOPS */
+
+@media screen and (min-width: 1280px) {.projects-grid {grid-template-columns: repeat(3, 1fr);}}
+
+
+/* ================================== FOOTER / CONTACT ================================== */
+
+.site-footer {text-align: center; background-color: var(--dark); color: white; padding: 35px 15px 15px; margin-top: 25px; border-radius: 10px; scroll-margin-top: 20px;}
+
+.site-footer h2 {color: white;}
+
+.site-footer .eyebrow {color: var(--pale);}
+
+.site-footer p {max-width: 600px; margin-left: auto; margin-right: auto;}
+
+.site-footer .primary-button {background-color: white; color: var(--dark);}
+
+.site-footer .primary-button:hover {background-color: var(--pale);}
+
+.copyright {border-top: 1px solid var(--light); padding-top: 15px; margin-top: 30px; font-size: 12px; color: var(--pale);}
+
+/* ================================== RESPONSIVE NAVIGATION ================================== */
+
+/* MOBILE AND TABLET: VERTICAL NAVIGATION */
+
+.dropdown-nav {position: sticky; top: 0; left: 0; z-index: 1000; width: 100%; height: auto; background-color: var(--primary); padding: 10px; display: flex; flex-direction: column; align-items: center;}
+
+/* DROPDOWN BUTTON */
+
+.dropdown-toggle {display: block; width: 100%; max-width: 150px; background-color: var(--dark); color: white; border: none; padding: 10px; border-radius: 6px; font-size: 13px; font-weight: bold; cursor: pointer;}
+
+/* HORIZONTAL NAVIGATION LINKS */
+
+.nav-links {display: none; flex-direction: row; flex-wrap: wrap; justify-content: center; align-items: center; width: 100%; margin-top: 10px; gap: 5px;}
+
+.nav-links.show {display: flex;}
+
+.nav-links a {display: block; color: white; text-decoration: none; font-weight: bold; font-size: 12px; padding: 10px 8px; text-align: center; border-radius: 6px; white-space: nowrap;}
+
+.nav-links a:hover {background-color: var(--dark);}
+
+/* ================================== DESKTOP NAVIGATION ================================== */
+
+@media screen and (min-width: 1280px) {
+
+    .dropdown-nav {position: sticky; top: 0; left: auto; width: 100%; height: auto; background-color: var(--primary); padding: 0 20px; flex-direction: row; align-items: center; justify-content: center;}
+
+    .dropdown-toggle {display: none;}
+
+    .nav-links {display: flex; flex-direction: row; justify-content: center; align-items: center; width: auto ;margin: 0; gap: 15px;}
+
+    .nav-links a {width: auto; font-size: 15px; padding: 15px 20px;}
+}
+
+/* ================================== TABLETS AND DESKTOPS ================================== */
+
+@media screen and (min-width: 768px) {main {padding: 35px;} .hero {gap: 30px; padding: 40px;} .profile-image {width: 30%; max-width: 250px;} .hero-content p {font-size: 16px;} .projects-grid {grid-template-columns: repeat(2, 1fr);} .content-section {padding: 45px 15px;}}
+
+/* ================================== LARGE DESKTOPS ================================== */
+
+@media screen and (min-width: 1280px) {.projects-grid {grid-template-columns: repeat(3, 1fr);} .hero {padding: 55px;} .profile-image {max-width: 300px;} main {padding: 45px;} .page-layout {margin-left: 0;}}
+
+/* ================================== REDUCED MOTION ACCESSIBILITY ================================== */
+
+@media (prefers-reduced-motion: reduce) {html {scroll-behavior: auto;}*, *::before, *::after {animation-duration: 0.01ms !important; transition-duration: 0.01ms !important;}}
+
+/* ================================== CONTACT FORM ================================== */
+
+.contact-form {max-width: 600px; margin: 25px auto; padding: 25px; background-color: var(--white); border-radius: 10px; box-shadow: 0 3px 12px rgba(0,0,0,0.08); text-align: left;}
+
+.form-group {display: flex; flex-direction: column; margin-bottom: 18px;}
+
+.form-group label {color: var(--text); font-weight: bold; margin-bottom: 6px;}
+
+.form-group input:not([type="checkbox"]), .form-group textarea, .form-group select {width: 100%; padding: 12px; border: 1px solid #aababa; border-radius: 6px; font-family: Arial, sans-serif; font-size: 14px; color: var(--text); background-color: white;}
+
+.form-group textarea {resize: vertical;}
+
+/* DROPDOWN STYLING */
+
+.form-group select {width: 100%; padding: 12px; border: 1px solid #aababa; border-radius: 6px; font-family: Arial, sans-serif; font-size: 14px; color: var(--text); background-color: white; cursor: pointer;}
+
+/* CHECKBOX STYLING */
+
+.form-label {color: var(--text); font-weight: bold; margin: 0 0 10px; grid-column: 1 / -1;}
+
+.checkbox-group {display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px 20px;}
+
+.checkbox-group label {display: flex; flex-direction: row; align-items: center; gap: 10px; cursor: pointer; color: var(--text); margin-bottom: 8px;}
+
+.checkbox-group input[type="checkbox"] {width: 18px; height: 18px; accent-color: var(--primary); cursor: pointer;}
+
+/* FOCUS ACCESSIBILITY */
+
+.form-group select:focus-visible, .form-group input:focus-visible, .form-group textarea:focus-visible, .checkbox-group input:focus-visible {outline: 3px solid var(--light); outline-offset: 3px;}
+
+.form-group input:focus, .form-group textarea:focus {outline: 3px solid var(--light); outline-offset: 2px; border-color: var(--dark);}
+
+/* INVALID INPUT */
+
+.form-group input.invalid, .form-group textarea.invalid, .form-group select.invalid {border: 2px solid #c62828;}
+
+.form-group input.valid, .form-group textarea.valid, .form-group select.valid {border: 2px solid var(--primary);}
+
+/* ERROR MESSAGES */
+
+.error-message {display: block; color: #c62828; font-size: 13px; margin-top: 5px; font-weight: bold;}
+
+/* FORM FEEDBACK */
+
+.form-feedback {margin: 15px 0; padding: 12px; border-radius: 6px; font-size: 14px; font-weight: bold;}
+
+.form-feedback:empty {display: none;}
+
+.form-feedback.success {background-color: #e0f2e9; color: #216b43; border: 1px solid #70b88c;}
+
+.form-feedback.error {background-color: #fde8e8; color: #a51f1f; border: 1px solid #d98282;}
+
+/* SUBMIT BUTTON */
+
+.contact-form .primary-button {border: none; cursor: pointer; font-size: 14px;}
+
+.contact-form .primary-button:focus-visible {outline: 3px solid #ffcc00; outline-offset: 4px;}
+
+/* MOBILE FORM ADJUSTMENTS */
+
+@media screen and (max-width: 480px) {.contact-form {padding: 18px;}
+
+.form-group input:not([type="checkbox"]), .form-group textarea, .form-group select {font-size: 16px;}}
+
+/* RESPONSIVE TABLES */
+
+.table-container {width: 100%; max-width: 100%; overflow-x: auto; overflow-y: hidden; -webkit-overflow-scrolling: touch; margin-bottom: 15px;}
+
+.table-container table {width: 100%; min-width: 600px; border-collapse: collapse;}
+
+.table-container th, .table-container td {overflow-wrap: break-word;}
+
+.page-layout, main, .content-section, .skills-grid {min-width: 0; max-width: 100%;}
+
+.table-note {font-size: 0.9rem; color: var(--dark); margin-bottom: 8px; font-style: italic;}
+
+@media (min-width: 768px) {.table-note {display: none;}}
+
+/* IMAGE LIGHTBOX */
+
+.project-image img {cursor: zoom-in;}
+
+.image-modal {display: none; position: fixed; inset: 0; background: rgba(0, 0, 0, 0.9); z-index: 2000; justify-content: center; align-items: center; padding: 20px;}
+
+.image-modal.show {display: flex;}
+
+.modal-image {max-width: 90%; max-height: 90%; object-fit: contain; border-radius: 8px;}
+
+.close-modal {position: absolute; top: 20px; right: 30px; font-size: 40px; color: white; cursor: pointer;}
